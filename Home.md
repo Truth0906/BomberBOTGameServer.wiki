@@ -9,4 +9,8 @@ int echo(String Message);
 int match(String ID, String Password);
 * String ID: Id
 * String ID: Password
+
+This API will login or register, then into pair the opponent.
+This API return at pair success! your can use getMap() to get the game map
+
 Note: If your id doesn't exist in server, server will register id and password
