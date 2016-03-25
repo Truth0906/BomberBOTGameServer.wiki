@@ -23,6 +23,7 @@ This API return at pair success! your can use getMap() to get the game map
 * Input
       
    String ID: **Id**
+
    String ID: **Password**
 
 * Output
