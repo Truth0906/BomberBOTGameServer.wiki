@@ -1,4 +1,5 @@
 # Welcome to the BomberBOTGameServer wiki!
+***
 
 ## API:
 
@@ -6,7 +7,7 @@
    String Message: the echo message you want
    Return value: the return message
 
-***
+
 This API will return the message you input.
 
 2. int match(String ID, String Password);
