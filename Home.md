@@ -4,31 +4,47 @@
 ## API:
 
 ### 1. String echo(String Message);
-* Input:
-* * String Message: the echo message you want
-* Output
-* * Return value: the return message
-
 
 This API will return the message you input.
 
-2. int match(String ID, String Password);
-   String ID: Id
-   String ID: Password
+* Input
+      
+      String Message: **the echo message you want**
+
+* Output
+
+      Return value: **the return message**
+
+### 2. int match(String ID, String Password);
 This API will login or register, then into pair pool match your new opponent.
+
 This API return at pair success! your can use getMap() to get the game map
+
+* Input
+      
+   String ID: **Id**
+   String ID: **Password**
+
+* Output
+
+      Return value: **Error code**
+
 Note: If your id doesn't exist in server, server will register id and password
 
-3. int[][] getMap()
+### 3. int[][] getMap()
 This API will return the game map, if match() success.
+* Output
 
-4. int getErrorCode()
+      Return value: **Error code**
+
+### 4. int getErrorCode()
 This API will return error code. You can check anytime.
+* Output
 
-6. int getErrorMessage()
+      Return value: **Game map**
+
+### 5. int getErrorMessage()
 This API will return error message. If some error occur, you can check for the reason.
-***
+* Output
 
-***
-
-***
+      Return value: **Error message**
