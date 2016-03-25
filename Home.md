@@ -4,8 +4,10 @@
 ## API:
 
 ### 1. String echo(String Message);
-* String Message: the echo message you want
-   Return value: the return message
+* Input:
+* * String Message: the echo message you want
+* Output
+* * Return value: the return message
 
 
 This API will return the message you input.
