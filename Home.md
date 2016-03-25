@@ -1,4 +1,4 @@
-### Welcome to the BomberBOTGameServer wiki!
+# Welcome to the BomberBOTGameServer wiki!
 
 ## API:
 
@@ -7,7 +7,7 @@
 
 
 
-# 1. String echo(String Message);
+### 1. String echo(String Message);
    String Message: the echo message you want
    Return value: the return message
 This API will return the message you input.
