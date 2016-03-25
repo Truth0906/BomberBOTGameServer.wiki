@@ -35,13 +35,13 @@ Note: If your id doesn't exist in server, server will register id and password
 This API will return the game map, if match() success.
 * Output
 
-      Return value: **Error code**
+      Return value: **Game map**
 
 ### 4. int getErrorCode()
 This API will return error code. You can check anytime.
 * Output
 
-      Return value: **Game map**
+      Return value: **Error code**
 
 ### 5. int getErrorMessage()
 This API will return error message. If some error occur, you can check for the reason.
