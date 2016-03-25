@@ -2,14 +2,11 @@
 
 ## API:
 
-
-
-
-
-
 ### 1. String echo(String Message);
    String Message: the echo message you want
    Return value: the return message
+
+***
 This API will return the message you input.
 
 2. int match(String ID, String Password);
@@ -27,3 +24,8 @@ This API will return error code. You can check anytime.
 
 6. int getErrorMessage()
 This API will return error message. If some error occur, you can check for the reason.
+***
+
+***
+
+***
