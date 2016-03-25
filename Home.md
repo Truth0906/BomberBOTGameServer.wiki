@@ -2,7 +2,7 @@ Welcome to the BomberBOTGameServer wiki!
 
 API:
 
-int echo(String Message);
+1. 1. 1. 1. 1. 1. 1. 1. 1. int echo(String Message);
 * String Message: the echo message you want
 * Return value: error code
 
@@ -17,12 +17,11 @@ This API return at pair success! your can use getMap() to get the game map
 
 Note: If your id doesn't exist in server, server will register id and password
 
-int[][] getMap();
+int[][] getMap()
 This API will return the game map, if match() success.
 
-int getErrorCode();
+int getErrorCode()
 This API will return error code. You can check anytime.
 
-int getErrorMessage();
-
+int getErrorMessage()
 This API will return error message. If some error occur, you can check for the reason.
