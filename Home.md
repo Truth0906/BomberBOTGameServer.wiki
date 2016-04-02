@@ -49,3 +49,21 @@ This API will return error message. If some error occur, you can check for the r
 * Output
 
       Return value: **Error message**
+
+### 6. int getPlayerMark()
+This API will return your player mark in game map.
+* Output
+
+      Return value: **player mark**
+
+### 7. boolean isGameEnd()
+This API will return the boolean value that game is finish or not.
+* Output
+
+      Return value: **the boolean value that game is finish or not**
+
+### 8. String getGameResult()
+This API will return the game result message when game is finish.
+* Output
+
+      Return value: **the game result message**
