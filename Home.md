@@ -51,6 +51,7 @@ This API will return the game map, if match() success.
 
    int putBombFlag: **put bomb before or after move, even not put bomb**
 
+        int NotPutBomb = 	  		        0x0000;
         int putBombBeforeMove = 	  		0x0010;
         int putBombAfterMove =  	  		0x0020;
 
