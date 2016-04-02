@@ -58,3 +58,5 @@ This API will return the game map, if match() success.
 * Output
 
       Return value: **Map**, **Message**, **Errorcode**, **GameEnd** and **PlayerMark**
+
+      Note: If GameEnd is true, this api will return one more value **GameResult**
